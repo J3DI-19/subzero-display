@@ -1,0 +1,27 @@
+Bundled Subzero themes
+
+The repository's MIT license applies to the application source code.
+The following media have individual terms.
+
+Abyssal Bloom (abyssal-bloom.mp4)
+Adapted from “Jellyfish at Monterey Bay Aquarium 4 2017-11-21” by Fastily.
+Source: https://commons.wikimedia.org/wiki/File:Jellyfish_at_Monterey_Bay_Aquarium_4_2017-11-21.webm
+Original and adaptation: CC BY-SA 4.0.
+License: https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Cropped, resized, shortened, muted, and crossfaded for looping.
+
+Southern Lights (southern-lights.mp4)
+Adapted from “Time lapse video of aurora australia” by Caroline Jones.
+Source: https://commons.wikimedia.org/wiki/File:Time_lapse_video_of_aurora_australia.webm
+Original and adaptation: CC BY 2.0.
+License: https://creativecommons.org/licenses/by/2.0/
+Changes: Cropped, resized, shortened, muted, and crossfaded for looping.
+
+Canyon of Fire (canyon-of-fire.mp4)
+“Canyon_of_Fire_New-Slow” from the SDO Video Toolkit.
+Credit: NASA's Goddard Space Flight Center and Solar Dynamics Observatory.
+Toolkit production by Scott Wiessinger; visualizations by Tom Bridgman.
+Source: https://svs.gsfc.nasa.gov/14126/
+NASA media guidelines: https://www.nasa.gov/nasa-brand-center/images-and-media/
+Changes: Cropped, resized, shortened, muted, and crossfaded for looping.
+NASA does not sponsor or endorse Subzero Display.

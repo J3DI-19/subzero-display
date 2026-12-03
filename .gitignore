@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+themes.json
+themes.json.tmp
+display.log
+preview.png
+preview-light.png
+karnage-autostart.txt

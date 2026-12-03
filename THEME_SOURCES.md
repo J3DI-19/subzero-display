@@ -1,0 +1,27 @@
+# Optional wallpaper sources
+
+These third-party clips and illustrations are listed for reference. Obtain files from their authors or authorized sources where permitted, then add them using **Studio → Choose media**. The repository contains the three clips listed in the bundled media credits.
+
+- [Camellya](https://motionbgs.com/mobile/camellya-wuthering-waves)
+- [Sung Jinwoo](https://motionbgs.com/mobile/shadow-monarch-jinwoo)
+- [Ken Kaneki](https://motionbgs.com/mobile/ken-kaneki-in-tokyo-ghoul)
+- [Yor Forger](https://motionbgs.com/mobile/thorn-princess-yor-forger)
+- [Fubuki](https://motionbgs.com/mobile/fubuki-one-punch-man)
+- [Makima](https://motionbgs.com/mobile/makima-bloodbound-grace)
+- [Jinwoo · Master of Shadows](https://motionbgs.com/mobile/sung-jin-woo-2)
+- [Kaneki · Black Reaper](https://www.pixiv.net/en/artworks/57955931)
+- [Anos & the Necron Twins](https://wall.alphacoders.com/big.php?i=1061739)
+- [Pixel Night City](https://motionbgs.com/mobile/pixel-cyberpunk-night-city)
+- [Skyline R32](https://motionbgs.com/mobile/nissan-gt-r32-rocket-bunny)
+- [Event Horizon](https://motionbgs.com/black-hole2)
+- [Frieren · Quiet Ripples](https://motionbgs.com/mobile/frieren-quiet-ripples)
+- [Crimson · Yor Forger](https://motionbgs.com/mobile/yor-forger-deadly-beauty)
+- [Crimson · Blood Moon](https://motionbgs.com/mobile/blood-red-moon)
+- [Violet · Raiden](https://motionbgs.com/mobile/raiden-shogun-violet-evening)
+- [Violet · Nebula](https://motionbgs.com/mobile/cosmic-violet-nebula)
+- [Cyan · Poolside Makima](https://motionbgs.com/makima-pool-2)
+- [Cyan · Ocean Reef](https://motionbgs.com/ocean-from-above)
+- [White · Pearl Portrait](https://motionbgs.com/white-haired-girl)
+- [White · Alpine Mirror](https://motionbgs.com/mobile/lake-and-mountain-in-snow)
+- [Green · Tsunade](https://motionbgs.com/mobile/tsunade)
+- [Green · Windblown Field](https://motionbgs.com/mobile/green-field)
